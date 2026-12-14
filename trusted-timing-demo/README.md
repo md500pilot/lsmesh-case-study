@@ -14,4 +14,4 @@ The demonstration models decision outcomes. It uses plain strings and a simulate
 
 ## Licensing and collaboration
 
-Patent pending. Open for licensing, integration and joint development. For questions or to discuss licensing, integration, or joint development, [contact James Matsumoto, Kairoshield](https://github.com/md500pilot).
+Patent pending. Open for licensing, integration and joint development. For questions or to discuss licensing, integration, or joint development, [contact James Matsumoto, Kairoshield](https://github.com/md500pilot) by email at [james@kairoshield.com](mailto:james@kairoshield.com).
