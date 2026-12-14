@@ -2,6 +2,8 @@
 
 ## Hardware root of trust for time
 
+[Explore the architecture and use cases](TRUSTED-TIMING-ARCHITECTURE.md), including remote attestation, GPS and network timing, accelerator verification, blockchain audit, and authenticated ranging.
+
 Kairoshield is researching hardware-backed time attestation, also called a temporal root of trust. A valid cryptographic signature establishes integrity and signing-key provenance. A verifier still needs a basis for deciding whether signed evidence is recent enough to use.
 
 | Problem | Proposed application |
