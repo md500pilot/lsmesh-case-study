@@ -46,3 +46,7 @@ The stored baseline is not a fresh physical-time proof. This build does not esta
 The next milestone is to verify that each node gets fresh peer positions within two seconds. A keeper USB capture saw reports from every member. Median arrival gaps at that output ranged from 3.05 to 4.06 seconds, and that particular indoor run had no valid GPS fixes. The follow-up will measure valid position updates at the receiving nodes.
 
 This repository presents the engineering case study and the experimental V2 firmware checkpoint. The source includes authenticated encryption code but no enrolled device keys or NVS backups. The experimental upload does not establish production readiness.
+
+## Trusted timing demonstration
+
+[Run the synthetic Python demo](trusted-timing-demo/README.md) to see how a receiver evaluates identity, freshness, and revocation.
