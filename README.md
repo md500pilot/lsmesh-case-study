@@ -1,4 +1,22 @@
 # LSMesh: Self-healing sub-GHz wireless mesh
+
+## Hardware root of trust for time
+
+Kairoshield is researching hardware-backed time attestation, also called a temporal root of trust. A valid cryptographic signature establishes integrity and signing-key provenance. A verifier still needs a basis for deciding whether signed evidence is recent enough to use.
+
+| Problem | Proposed application |
+| --- | --- |
+| How can I verify the freshness of signed evidence? | Evaluate the clock evidence behind a timestamp before accepting an attestation, sensor reading, or signed event. |
+| How can I detect replayed messages or stale commands? | Combine attested time with a nonce or sequence number to detect repeats, including repeats within the allowed time window. |
+| How can I gate key use on trusted time? | Explore secure-element policies that require fresh, verified time evidence before allowing a key operation or releasing a wrapped key. |
+| How could this support ADS-B authentication research? | Explore whether a verifier can assess the freshness of authenticated surveillance broadcasts and check whether the signing identity is bound to enrolled hardware on an allowlist. |
+
+The ADS-B concept would require authenticated messages, trusted enrollment, and a way to revoke entries. A hardware allowlist would help answer which enrolled hardware the verifier recognizes. Independent evidence would still be needed to validate reported position. This is research, with no operational aviation or certification claim.
+
+The proposed hardware layer uses time-varying hardware evidence. Resistance to cloning or spoofing depends on the threat model and needs validation. A future evaluation framework could specify how to test clock accuracy, freshness, enrollment, revocation, and spoof resistance.
+
+The [Python demo](trusted-timing-demo/README.md) models decisions using synthetic identities and a simulated clock. Its results cover simulated acceptance, freshness, identity mismatch, and revocation. Physical clock validation, cryptographic signing, secure-element integration, and ADS-B operation are outside the demo's scope.
+
 
 **LSMesh recovered from a physical keeper power cut in under four seconds.** In the bench test, the successor took over in about 3.5 seconds, with no competing keeper observed. When power returned, the original keeper rejoined automatically as a member.
 
