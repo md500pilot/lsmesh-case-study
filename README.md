@@ -50,3 +50,5 @@ This repository presents the engineering case study and the experimental V2 firm
 ## Trusted timing demonstration
 
 [Run the synthetic Python demo](trusted-timing-demo/README.md) to see how a receiver evaluates identity, freshness, and revocation.
+
+Project contact: [James Matsumoto, Kairoshield](https://github.com/md500pilot).
